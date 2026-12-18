@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090713"><title>SASUKE-WIRE</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<main class="shell">
+  <header class="top"><a class="brand" href="index.html"><span class="logo-mark">S</span><span id="brandName">SASUKE-WIRE</span></a><a class="text-link" href="admin.html">Admin</a></header>
+  <section class="panel">
+    <div class="eyebrow">PRIVATE ACCESS</div><h1 id="headline">SASUKE-WIRE</h1>
+    <p class="sub" id="tagline">No account. No password. Just your key.</p>
+    <div id="maintenance" class="notice hidden">This site is temporarily under maintenance.</div>
+    <label for="keyInput">ACCESS KEY</label>
+    <div class="inputrow"><input id="keyInput" autocomplete="off" spellcheck="false" placeholder="SASK-XXXX-XXXX-XXXX"><button id="pasteBtn" class="secondary">Paste</button></div>
+    <button id="unlockBtn" class="primary">Unlock <span>↗</span></button>
+    <p id="status" class="status" aria-live="polite"></p>
+    <p class="foot">No key? <a id="contactLink" href="#">Contact the site owner</a></p>
+  </section>
+  <footer>© <span id="year"></span> <span id="footerName">SASUKE-WIRE</span></footer>
+</main>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
